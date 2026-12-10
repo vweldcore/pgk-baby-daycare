@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Schedule a private family tour or contact PGK Baby Day Care Centre." />
+  <title>Book a Tour &amp; Contact | PGK Baby Day Care Centre</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true">PGK</span>
+        <span><strong>PGK Baby Day Care</strong><small>Centre · Ages 3 mo – 5 yrs</small></span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="safety.html">Safety &amp; Care</a>
+        <a href="faq.html">Parent FAQ</a>
+        <a class="btn btn-primary active" href="contact.html">Book a Tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Visit PGK Baby Day Care Centre</span>
+        <h1>Schedule Your Private Family Tour</h1>
+        <p>Come walk through our classrooms, meet our lead caregivers, and ask every question in person.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container tour-grid">
+        <div class="card">
+          <h2>Centre Hours &amp; Location</h2>
+          <p style="margin-top:0.5rem;">We welcome weekday tours by appointment so we can give your family our undivided attention.</p>
+          <ul class="contact-list" style="margin-top:1.2rem;">
+            <li><strong>Address:</strong> <span id="displayAddress">Kosofe, Lagos, Nigeria</span></li>
+            <li><strong>Hours:</strong> <span id="displayHours">Monday – Friday · 7:00 AM – 6:00 PM</span></li>
+            <li><strong>Phone / WhatsApp:</strong> <span id="displayPhone">+234 800 000 0000</span></li>
+          </ul>
+        </div>
+
+        <form id="tourForm" class="card tour-form" novalidate>
+          <h3>Send a Tour Request via WhatsApp</h3>
+          <label>Parent / Guardian Name *
+            <input type="text" name="parentName" required placeholder="e.g., Mrs. Adeyemi" />
+          </label>
+          <label>Phone / WhatsApp Number *
+            <input type="tel" name="parentPhone" required placeholder="e.g., 0803 123 4567" />
+          </label>
+          <label>Child's Age Group *
+            <select name="childAge" required>
+              <option value="">Select age group...</option>
+              <option value="Infant (3–12 months)">Infant (3–12 months)</option>
+              <option value="Toddler (12–24 months)">Toddler (12–24 months)</option>
+              <option value="Early Explorer (2–3 years)">Early Explorer (2–3 years)</option>
+              <option value="Pre-K (3–5 years)">Pre-K (3–5 years)</option>
+            </select>
+          </label>
+          <label>Preferred Tour Date *
+            <input type="date" id="tourDate" name="tourDate" required />
+          </label>
+          <label>Target Start Month
+            <input type="text" name="startMonth" placeholder="e.g., January 2027" />
+          </label>
+          <label>Questions or Notes
+            <textarea name="notes" rows="3" placeholder="Any allergies, feeding routine, or questions?"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Book Tour via WhatsApp</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>PGK Baby Day Care Centre</strong>
+        <p>Nurturing infants, toddlers, and young learners with warmth, safety, and structure.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="safety.html">Safety</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <small>© <span id="year"></span> PGK Baby Day Care Centre. All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
