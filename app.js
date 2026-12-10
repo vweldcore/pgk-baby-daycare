@@ -1,9 +1,9 @@
 const SITE_CONFIG = {
   centreName: 'PGK Baby Day Care Centre',
-  address: 'Kosofe, Lagos, Nigeria (Update exact street address)',
+  address: 'Oteyi Town, Ilaro–Papa Expressway, Ogun State, Nigeria',
   hours: 'Monday – Friday · 7:00 AM – 6:00 PM',
-  phoneDisplay: '+234 800 000 0000',
-  whatsappDigits: '2348000000000'
+  phoneDisplay: '+234 906 877 1239 (09068771239)',
+  whatsappDigits: '2349068771239'
 };
 
 function makeKidsIllustration(type) {
